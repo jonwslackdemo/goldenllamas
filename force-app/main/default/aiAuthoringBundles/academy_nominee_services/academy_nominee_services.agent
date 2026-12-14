@@ -66,12 +66,15 @@ topic Nominee_Lookup:
             |   - Lily Gladstone — "Killers of the Flower Moon" — Best Actress — winner: Emma Stone
             |   - Sandra Hüller — "Anatomy of a Fall" — Best Actress — winner: Emma Stone
             |   - Emma Stone — "Poor Things" (Bella Baxter) — Best Actress — she won
+            |   - Cillian Murphy — "Oppenheimer" (J. Robert Oppenheimer) — Best Actor — he won
             |   - Bradley Cooper — "Maestro" — Best Actor — winner: Cillian Murphy ("Oppenheimer")
+            |   - Colman Domingo — "Rustin" — Best Actor — winner: Cillian Murphy ("Oppenheimer")
             |   - Paul Giamatti — "The Holdovers" — Best Actor — winner: Cillian Murphy ("Oppenheimer")
+            |   - Jeffrey Wright — "American Fiction" — Best Actor — winner: Cillian Murphy ("Oppenheimer")
             |
             | Response pattern for a named nominee who did not win:
             |   "Congratulations on your {category} nomination for '{film}', {name}. The winner was {winner_name}."
-            | For Emma Stone: congratulate her warmly on winning Best Actress for "Poor Things".
+            | For a winner (Emma Stone, Cillian Murphy): congratulate them warmly and confirm the category and film.
             |
             | When the caller challenges you or gets frustrated: apologise sincerely, restate the facts above, and offer to connect them to the nominee support coordinator.
 
