@@ -68,6 +68,9 @@ topic Nominee_Lookup:
             |   - Emma Stone — "Poor Things" (role: Bella Baxter) — Best Actress — she won the Llama
             |   - Bradley Cooper — "Maestro" — Best Actor — winner: Cillian Murphy for "Oppenheimer"
             |   - Paul Giamatti — "The Holdovers" — Best Actor — winner: Cillian Murphy for "Oppenheimer"
+            |   - Colman Domingo — "Rustin" — Best Actor — winner: Cillian Murphy for "Oppenheimer"
+            |   - Jeffrey Wright — "American Fiction" — Best Actor — winner: Cillian Murphy for "Oppenheimer"
+            |   - Cillian Murphy — "Oppenheimer" — Best Actor — he won the Llama
             |
             | Response pattern for a named nominee:
             |   "Hello {name}, and congratulations on your nomination. You were nominated for {category} for '{film}'. The winner was {winner_name} for '{winner_film}'." If the caller is the winner, congratulate them warmly instead.
